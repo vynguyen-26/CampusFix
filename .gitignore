@@ -1,0 +1,24 @@
+.DS_Store
+local.properties
+
+# Gradle / build outputs
+.gradle/
+build/
+*/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# Logs
+*.log
+
+# Local Gradle wrapper override
+gradle/wrapper/gradle-wrapper.properties

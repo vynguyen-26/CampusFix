@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".view.IssueCreation"
+    android:scrollbars="vertical"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:paddingStart="5dp"
+        android:paddingTop="25dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/header"
+        android:fontFamily="sans-serif-medium"
+        android:background="@color/white"
+        android:text="Create an Issue"
+        android:textSize="30sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:id="@+id/title_header"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="5dp"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/textSecondary"
+
+        android:text="Title" />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_marginHorizontal="5dp"
+        android:id="@+id/title_text"
+        app:layout_constraintTop_toBottomOf="@+id/title_header"
+        android:inputType="text"
+        android:background="@drawable/rounded_background"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:id="@+id/category_header"
+        app:layout_constraintTop_toBottomOf="@id/title_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="5dp"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/textSecondary"
+
+        android:text="Category" />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_marginHorizontal="5dp"
+        android:id="@+id/category_text"
+        app:layout_constraintTop_toBottomOf="@+id/category_header"
+        android:inputType="text"
+        android:background="@drawable/rounded_background"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:id="@+id/priority_header"
+        app:layout_constraintTop_toBottomOf="@id/category_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="5dp"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/textSecondary"
+        android:text="Priority" />
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/radio_group"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/priority_header">
+    <RadioButton
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="Urgent"
+        android:id="@+id/urgent_button"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/red"
+        app:layout_constraintTop_toBottomOf="@+id/priority_header"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <RadioButton
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="Important"
+        android:id="@+id/important_button"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="@color/yellow"
+        app:layout_constraintTop_toBottomOf="@+id/urgent_button"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <RadioButton
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="Relaxed"
+        android:id="@+id/relaxed_button"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="@color/green"
+        app:layout_constraintTop_toBottomOf="@+id/important_button"
+        app:layout_constraintStart_toStartOf="parent"/>
+    </RadioGroup>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:id="@+id/description_header"
+        app:layout_constraintTop_toBottomOf="@id/radio_group"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="5dp"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/textSecondary"
+
+        android:text="Description" />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginHorizontal="5dp"
+        android:padding="5dp"
+        android:id="@+id/description_text"
+        android:inputType="textMultiLine"
+        android:scrollbars="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/description_header"
+
+        android:background="@drawable/rounded_background"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

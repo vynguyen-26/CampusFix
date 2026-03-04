@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957426321888",
+    "project_id": "campusfixauthenticate",
+    "storage_bucket": "campusfixauthenticate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957426321888:android:9bc53c1b9233ccecd64385",
+        "android_client_info": {
+          "package_name": "com.example.sprintproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWeEb7DTDjkf3V0WNHU6WG1jU7D8Ug9Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom text size -->
+    <style name="bottom_nav_text" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Custom icons color-->
+    <style name="bottom_nav_indicator">
+        <item name="shapeAppearanceOverlay">@style/bottom_nav_indicator</item>
+        <item name="android:color">@color/brandPrimary</item>
+    </style>
+
+    <style name="Widget.Theme.SprintProject.ButtonBar.Fullscreen" parent="">
+        <item name="android:background">@color/black_overlay</item>
+        <item name="android:buttonBarStyle">?android:attr/buttonBarStyle</item>
+    </style>
+
+    <style name="CircleImageStyle">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>
+
